@@ -1,4 +1,4 @@
-<h1 align="center">👋 Bem Vindo! 👋</h1>
+<h1 align="center"> Bem Vindo! </h1>
 
 ###
 
@@ -10,7 +10,7 @@
 
 ###
 
-<p align="left">✨ Falo ingles em nivel avançado<br>📚 Estou cursando Análise e Desenvolvimento de Sistemas (CEUB)<br>🧗‍♂️ Pretendo aumentar minha experiencia como programador backend<br>🌟 Experiência como auxiliar Tecnico em uma creche (Escola Castelinho da Criança)</p>
+<p align="left"> Falo ingles em nivel avançado<br> Estou cursando Análise e Desenvolvimento de Sistemas (CEUB)<br> Pretendo aumentar minha experiencia como programador backend<br> Experiência como auxiliar Tecnico em uma creche (Escola Castelinho da Criança)</p>
 
 ###
 
