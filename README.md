@@ -8,7 +8,7 @@
 
 <br>
 
-<a href="https://www.linkedin.com/in/enzo-noronha-397a703b4/"><img src="https://img.shields.io/badge/LinkedIn-0f4c5c?style=for-the-badge&logo=linkedin&logoColor=f8f1e7" alt="LinkedIn" /></a>
+<a href="https://www.linkedin.com/in/enzo-noronha/"><img src="https://img.shields.io/badge/LinkedIn-0f4c5c?style=for-the-badge&logo=linkedin&logoColor=f8f1e7" alt="LinkedIn" /></a>
 <a href="mailto:enzonoronhacs@gmail.com"><img src="https://img.shields.io/badge/Email-0f4c5c?style=for-the-badge&logo=gmail&logoColor=f8f1e7" alt="Email" /></a>
 <a href="https://enzonoronhacs.github.io"><img src="https://img.shields.io/badge/Portf%C3%B3lio-e3a72f?style=for-the-badge&logo=githubpages&logoColor=0f4c5c" alt="Portfólio" /></a>
 
@@ -23,7 +23,7 @@ Sou estudante de **Análise e Desenvolvimento de Sistemas no UniCEUB**, em Bras�
 Trabalho desde 2022 na **Escola Castelinho da Criança**, no Paranoá-DF, como auxiliar técnico: cuido de contratos e do sistema interno da escola. Foi ali que comecei a ver de perto como software sustenta a rotina de um negócio, e é isso que quero fazer profissionalmente.
 
 - Estudando agora: Java, Spring Boot, SQL e testes
-- Inglês avançado
+- Inglês intermediário
 - Uso Linux no dia a dia
 
 <br>
@@ -66,6 +66,6 @@ Trabalho desde 2022 na **Escola Castelinho da Criança**, no Paranoá-DF, como a
 ## Contato
 
 <a href="mailto:enzonoronhacs@gmail.com"><img src="https://img.shields.io/badge/enzonoronhacs@gmail.com-0f4c5c?style=flat-square&logo=gmail&logoColor=f8f1e7" alt="enzonoronhacs@gmail.com" /></a>
-<a href="https://www.linkedin.com/in/enzo-noronha-397a703b4/"><img src="https://img.shields.io/badge/Enzo%20Noronha-0f4c5c?style=flat-square&logo=linkedin&logoColor=f8f1e7" alt="LinkedIn" /></a>
+<a href="https://www.linkedin.com/in/enzo-noronha/"><img src="https://img.shields.io/badge/Enzo%20Noronha-0f4c5c?style=flat-square&logo=linkedin&logoColor=f8f1e7" alt="LinkedIn" /></a>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:1b7f79,100:0f4c5c&section=footer" width="100%" alt="" />
