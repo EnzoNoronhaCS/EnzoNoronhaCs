@@ -20,7 +20,7 @@
 
 Sou estudante de **Análise e Desenvolvimento de Sistemas no UniCEUB**, em Brasília, e estou construindo minha carreira em **desenvolvimento backend com Java**, com foco em sistemas corporativos.
 
-Trabalho desde 2022 na **Escola Castelinho da Criança**, no Paranoá-DF, como auxiliar técnico: cuido de contratos e do sistema interno da escola. Foi ali que comecei a ver de perto como software sustenta a rotina de um negócio, e é isso que quero fazer profissionalmente.
+Trabalho desde 2022 na **Escola Castelinho da Criança**, no Paranoá-DF, como Técnico de TI: cuido dos computadores, de contratos e do sistema interno da escola. Foi ali que comecei a ver de perto como software sustenta a rotina de um negócio, e é isso que quero fazer profissionalmente.
 
 - Estudando agora: Java, Spring Boot, SQL e testes
 - Inglês intermediário
