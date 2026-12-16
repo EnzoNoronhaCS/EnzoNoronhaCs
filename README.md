@@ -37,7 +37,7 @@ De 2022 a dezembro de 2026 trabalhei na **Escola Castelinho da Criança**, no Pa
   </tr>
   <tr>
     <td><b>Estudando</b></td>
-    <td><img src="https://skillicons.dev/icons?i=java,spring,c,postgres,docker&perline=9" alt="Java, Spring, C, PostgreSQL, Docker" /></td>
+    <td><img src="https://skillicons.dev/icons?i=java,spring,cpp,cs,dotnet,docker&perline=9" alt="Java, Spring, C++, C#, .NET, Docker" /></td>
   </tr>
 </table>
 
@@ -53,6 +53,16 @@ De 2022 a dezembro de 2026 trabalhei na **Escola Castelinho da Criança**, no Pa
 | [**Órbita Celulares**](https://github.com/EnzoNoronhaCS/OrbitaCelulares) | Protótipo de sistema de gestão para loja de celulares: PDV, estoque por IMEI, ordens de serviço e relatórios | `JavaScript` |
 | [**Site Chácara Pôr do Sol**](https://github.com/EnzoNoronhaCS/SiteChacara) | Site de aluguel de espaço para festas, com página de contrato | `HTML` `CSS` `JavaScript` |
 | [**Projetos Web**](https://github.com/EnzoNoronhaCS/Projetos_web) | Atividades de Desenvolvimento de Interface, da primeira página em HTML até um portfólio em Bootstrap e Vue | `HTML` `CSS` `JS` `Vue` |
+
+<br>
+
+## Em construção
+
+| Projeto | O que é | Stack |
+|---|---|---|
+| **API de chamados de TI** | API REST de Help Desk para abrir, acompanhar e encerrar chamados de TI | `Java` `Spring Boot` `JPA` `SQL` |
+| **Monitor de sistema** | Monitor para Linux no terminal: CPU, memória, disco e processos em tempo real | `C++` `Linux` |
+| **Inventário de TI** | Aplicação desktop para controlar o patrimônio de TI: equipamentos, responsáveis e situação | `C#` `.NET` |
 
 <br>
 
