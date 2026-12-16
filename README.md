@@ -49,7 +49,7 @@ Trabalho desde 2022 na **Escola Castelinho da Criança**, no Paranoá-DF, como a
 |---|---|---|
 | [**Bad Apple!! em Fourier**](https://github.com/EnzoNoronhaCS/Bad-Apple) | O clipe Bad Apple!! desenhado num plano cartesiano com séries de Fourier e epiciclos, sincronizado com a música | `Python` `JavaScript` |
 | [**Gerenciador de Contratos**](https://github.com/EnzoNoronhaCS/gerenciador-contratos) | Aplicação desktop para cadastro de contratos, cálculo de reajuste, alertas de vencimento e relatório de faturamento | `Python` `Tkinter` `POO` |
-| [**Site da Escola Castelinho**](https://github.com/EnzoNoronhaCS/SiteEscolinha) · [ver no ar](https://escolacastelinhodacrianca.com.br/) | Site institucional real de uma escola infantil, com SEO, acessibilidade e contato direto pelo WhatsApp | `HTML` `CSS` `JavaScript` |
+| [**Site da Escola Castelinho**](https://github.com/EnzoNoronhaCS/SiteEscolinha) | Site institucional real de uma escola infantil, com SEO, acessibilidade e contato direto pelo WhatsApp | `HTML` `CSS` `JavaScript` |
 | [**Órbita Celulares**](https://github.com/EnzoNoronhaCS/OrbitaCelulares) | Protótipo de sistema de gestão para loja de celulares: PDV, estoque por IMEI, ordens de serviço e relatórios | `JavaScript` |
 | [**Site Chácara Pôr do Sol**](https://github.com/EnzoNoronhaCS/SiteChacara) | Site de aluguel de espaço para festas, com página de contrato | `HTML` `CSS` `JavaScript` |
 | [**Projetos Web**](https://github.com/EnzoNoronhaCS/Projetos_web) | Atividades de Desenvolvimento de Interface, da primeira página em HTML até um portfólio em Bootstrap e Vue | `HTML` `CSS` `JS` `Vue` |
